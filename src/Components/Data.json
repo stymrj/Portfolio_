@@ -1,0 +1,104 @@
+{
+  "name": "Satyam Raj",
+  "contact": {
+    "location": "Noida, Uttar Pradesh, India",
+    "phone": "+91 8302783900",
+    "email": "sstymrj@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/stymrj/",
+    "github": "https://github.com/stymrj"
+  },
+  "summary": "Motivated Computer Science student skilled in Java, JavaScript, C, Python, and SQL, with experience in web development, cloud computing, and blockchain. Proficient in OOP and database management (MySQL), with a focus on building scalable solutions. Strong analytical, leadership, and teamwork skills, complemented by excellent communication and time management. Passionate about solving complex problems and staying ahead of tech trends.",
+  "education": [
+    {
+      "institution": "DIT University Dehradun",
+      "degree": "Bachelor of Technology in Computer Science and Engineering",
+      "location": "Dehradun, India",
+      "duration": "Aug 2020 - June 2024",
+      "cgpa": "8.11/10.00"
+    },
+    {
+      "institution": "Rajkiyakrit Sr Sec School Kanti",
+      "degree": "Intermediate Science - BSEB",
+      "location": "Muzaffarpur, Bihar",
+      "duration": "March 2020",
+      "grade": "80%"
+    },
+    {
+      "institution": "DAV Public School, Narhan-Panapur",
+      "degree": "Secondary Education",
+      "location": "East Champaran, Bihar",
+      "duration": "April 2017",
+      "cgpa": "10/10"
+    }
+  ],
+  "projects": [
+    {
+      "title": "FoodJunction",
+      "description": "A food ordering web application with real-time cart management and responsive UI.",
+      "duration": "Nov 2023",
+      "tools": ["HTML", "CSS", "JavaScript"],
+      "highlights": [
+        "Implemented real-time cart data manipulation using JavaScript.",
+        "Designed a responsive layout with Flexbox and Media Queries.",
+        "Enhanced user experience with interactive hover effects and smooth transitions."
+      ],
+      "repository": "https://github.com/stymrj/FoodJunction"
+    },
+    {
+      "title": "Gender-Age Prediction",
+      "description": "Detects gender and age from facial images using deep learning and computer vision.",
+      "duration": "Feb 2024 - May 2024",
+      "tools": ["Python", "TensorFlow", "scikit-learn", "OpenCV", "NumPy"],
+      "highlights": [
+        "Developed CNN-based gender and age prediction system with SVM classifier.",
+        "Preprocessed images for normalization and augmentation to improve accuracy.",
+        "Evaluated model performance on UTK Crop Faces dataset for classification accuracy."
+      ],
+      "repository": "https://github.com/stymrj/Gender-Age-Prediction"
+    }
+  ],
+  "skills": {
+    "programming_languages": ["Java", "Python", "HTML", "CSS", "JavaScript", "R"],
+    "databases": ["MySQL", "MongoDB"],
+    "cloud_technologies": ["AWS", "Google Cloud", "Azure"],
+    "devops_tools": ["Docker", "Git", "GitHub", "Jenkins", "Kubernetes", "Smart Contracts"],
+    "other_tools": ["Jupyter", "VS Code", "Android Studio", "Google Collab", "Postman", "Tableau"]
+  },
+  "extracurricular": [
+    {
+      "role": "Google Cloud Trainee",
+      "organization": "Qwiklabs",
+      "duration": "Oct 2022 - Feb 2024",
+      "details": "Completed hands-on labs mastering Google Cloud technologies and architecture."
+    },
+    {
+      "role": "Google Cloud Career Practitioner Pathway Participant",
+      "organization": "Google Cloud",
+      "duration": "Aug 2022 - Jan 2023",
+      "details": "Collaborated on cloud projects and gained practical experience with Google Cloud services."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Foundations of Data Science",
+      "date": "Oct 2023",
+      "link": "https://coursera.org/share/cf39f83ddd0f8dfcf2eb215467b61a48"
+    },
+    {
+      "title": "Introduction to Software Engineering",
+      "date": "Mar 2023",
+      "link": "https://coursera.org/share/eb80a9813317ef9e84117d1b7d65c294"
+    },
+    {
+      "title": "Cryptographic Hash and Integrity Protection",
+      "date": "Nov 2022",
+      "link": "https://coursera.org/share/40065d580a407c1a7e4ac246eda9e27d"
+    }
+  ],
+  "additional_info": {
+    "languages": ["English (Fluent)", "Hindi (Fluent)", "Bhojpuri (Native)"],
+    "interests": ["Vlogging", "Traveling", "Photography", "Technology Trends"],
+    "google_cloud_profile": "https://www.cloudskillsboost.google/public_profiles/1f37fa70-a554-431a-b724-24cdfb8b1e32",
+    "resume_drive_link": "https://drive.google.com/file/d/1cpAFPHsAlpBk1hDn02sqGbza42ixwyNB/view?usp=sharing"
+  }
+}
